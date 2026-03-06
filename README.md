@@ -1,68 +1,134 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Todo App - React
 
-## Available Scripts
+A simple and elegant Todo application built with React.
 
-In the project directory, you can run:
+## 🚀 Recent Updates (March 2026)
 
-### `npm start`
+This project has been modernized with the following improvements:
 
-Runs the app in the development mode.<br>
+- ⚡️ **Migrated from Create React App to Vite** for faster builds and better DX
+- 🔄 **Updated React 16 → React 18** for latest features and performance
+- 🧪 **Added Vitest** testing framework (ready for test implementation)
+- ✅ **GitHub Actions CI/CD** workflow for automated testing and linting
+- 🎨 **ESLint + Prettier** configuration for consistent code quality
+- 📦 **Modern tooling** with up-to-date dependencies
+
+## 📋 Available Scripts
+
+### Development
+
+```bash
+npm run dev
+```
+Runs the app in development mode with Vite's fast HMR.  
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-The page will reload if you make edits.<br>
-You will also see any lint errors in the console.
+### Testing
 
-### `npm test`
+```bash
+npm test              # Run tests in watch mode
+npm run test:ui       # Run tests with Vitest UI
+npm run test:coverage # Generate coverage report
+```
 
-Launches the test runner in the interactive watch mode.<br>
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Linting & Formatting
 
-### `npm run build`
+```bash
+npm run lint          # Check code with ESLint
+npm run lint:fix      # Auto-fix ESLint issues
+npm run format        # Format code with Prettier
+npm run format:check  # Check if code is formatted
+```
 
-Builds the app for production to the `build` folder.<br>
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Production Build
 
-The build is minified and the filenames include the hashes.<br>
-Your app is ready to be deployed!
+```bash
+npm run build         # Build for production
+npm run preview       # Preview production build locally
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+- **React 18** - UI library
+- **Vite** - Build tool and dev server
+- **Vitest** - Unit testing framework
+- **Testing Library** - React component testing
+- **ESLint** - Code linting
+- **Prettier** - Code formatting
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 📁 Project Structure
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+Todo-React/
+├── .github/
+│   └── workflows/
+│       └── ci.yml          # GitHub Actions CI/CD
+├── public/
+│   ├── favicon.ico
+│   └── manifest.json
+├── src/
+│   ├── AddToDo/
+│   │   └── addTodo.js
+│   ├── ToDoItem/
+│   │   └── todoItem.js
+│   ├── ToDoList/
+│   │   └── todoList.js
+│   ├── App.js
+│   ├── index.js
+│   └── setupTests.js       # Test configuration
+├── .eslintrc.json          # ESLint configuration
+├── .prettierrc.json        # Prettier configuration
+├── vite.config.js          # Vite build configuration
+├── vitest.config.js        # Vitest test configuration
+├── index.html              # Entry HTML file
+└── package.json
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (Webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## 🚀 Getting Started
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. **Start development server:**
+   ```bash
+   npm run dev
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+3. **Run tests:**
+   ```bash
+   npm test
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🔧 Configuration Files
 
-### Code Splitting
+- **`.eslintrc.json`** - ESLint rules extending react-app config
+- **`.prettierrc.json`** - Prettier formatting rules
+- **`vite.config.js`** - Vite bundler configuration
+- **`vitest.config.js`** - Vitest testing configuration
 
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
+## 📝 Development Workflow
 
-### Analyzing the Bundle Size
+1. Make your changes
+2. Run `npm run lint:fix` to auto-fix linting issues
+3. Run `npm run format` to format code
+4. Run `npm test` to ensure tests pass
+5. Run `npm run build` to verify production build
 
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
+## 🤝 Contributing
 
-### Making a Progressive Web App
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
+## 📜 License
 
-### Advanced Configuration
+This project is open source and available under the MIT License.
 
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
+## 🙏 Acknowledgments
 
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `npm run build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+Originally bootstrapped with [Create React App](https://github.com/facebook/create-react-app).  
+Modernized with [Vite](https://vitejs.dev/) for improved performance and developer experience.
